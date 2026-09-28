@@ -171,9 +171,8 @@ local roc_format = h.make_builtin({
 	generator_opts = {
 		command = "roc",
 		args = {
-			"format",
+			"fmt",
 			"--stdin",
-			"--stdout",
 			--"$FILENAME",
 		},
 		to_stdin = true,
