@@ -23,8 +23,10 @@ require("mason-tool-installer").setup({
 		"ltex-ls",
 		"lua-language-server",
 		"markdownlint",
-		"netcoredbg",
-		"omnisharp",
+		-- 3.2.0-1092 ships netcoredbg-osx-arm64.zip but the mason registry expects osx-amd64.tar.gz (404); pin to last working release
+		{ "netcoredbg", version = "3.1.3-1062" },
+		-- v2.0.0 dropped the "-net6.0" asset names the mason registry still expects (404); pin to last working release
+		{ "omnisharp", version = "v1.39.15" },
 		"prettier",
 		"prisma-language-server",
 		"pylint",
