@@ -18,6 +18,8 @@
     path = ~/.gitconfig-work
 [credential "https://github.com"]
 	username = jfkonecn
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
 [filter "lfs"]
 	process = git-lfs filter-process
 	required = true
@@ -25,3 +27,6 @@
 	smudge = git-lfs smudge -- %f
 [commit]
     gpgsign = true
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
