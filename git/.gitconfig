@@ -19,7 +19,7 @@
 [credential "https://github.com"]
 	username = jfkonecn
 	helper = 
-	helper = !/usr/bin/gh auth git-credential
+	helper = !gh auth git-credential
 [filter "lfs"]
 	process = git-lfs filter-process
 	required = true
@@ -29,4 +29,4 @@
     gpgsign = true
 [credential "https://gist.github.com"]
 	helper = 
-	helper = !/usr/bin/gh auth git-credential
+	helper = !gh auth git-credential
