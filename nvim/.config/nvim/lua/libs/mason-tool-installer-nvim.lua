@@ -19,7 +19,8 @@ require("mason-tool-installer").setup({
 		"html-lsp",
 		"isort",
 		"java-debug-adapter",
-		"jdtls",
+		-- registry points v1.64.0 at a deleted eclipse snapshot build (404); pin to installed release
+		{ "jdtls", version = "v1.63.0" },
 		"ltex-ls",
 		"lua-language-server",
 		"markdownlint",

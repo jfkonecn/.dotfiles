@@ -42,7 +42,7 @@ require("lazy").setup({
 	"navarasu/onedark.nvim",
 
 	-- is a parser generator tool and an incremental parsing library
-	{ "nvim-treesitter/nvim-treesitter", build = ":TSUpdate" },
+	{ "nvim-treesitter/nvim-treesitter", branch = "main", build = ":TSUpdate" },
 	"nvim-treesitter/nvim-treesitter-context",
 
 	-- git manager
